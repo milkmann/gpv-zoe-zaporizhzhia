@@ -48,7 +48,7 @@ flowchart TD
 
     subgraph GHA["⚙️ 2. Автоматичний пайплайн (GitHub Actions)"]
         CRON["Home Assistant (основний тригер)<br/>+ Cloudflare Worker (кожні 10 хв)<br/>+ резервний cron GitHub"] --> RUN["scripts/parser.py"]
-        ZOE -.->|HTML-публікації (з UA IP)| RUN
+        ZOE -.->|"HTML-публікації (з UA IP)"| RUN
         TG_SRC -.->|Якщо сайт заблоковано на раннері| RUN
         FB -.->|Якщо обидва недоступні| RUN
         RUN --> PNG["scripts/render_png.py<br/>PNG-таблиці + Visual Diff"]
