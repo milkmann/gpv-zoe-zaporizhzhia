@@ -1,6 +1,6 @@
 {
   "regionId": "Zaporizhzhia",
-  "lastUpdated": "2026-12-28T04:30:42.921332+00:00",
+  "lastUpdated": "2026-12-28T04:40:53.428299+00:00",
   "fact": {
     "data": {
       "1798408800": {
@@ -2655,5 +2655,7 @@
   "availability": {
     "1798495200": "unpublished"
   },
-  "schedule_updates": {}
+  "schedule_updates": {
+    "1798408800": "28.12.2026 06:29"
+  }
 }
